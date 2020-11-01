@@ -18,7 +18,7 @@
 
 # Plugins Visual Studio Code
 * Portuguese(Brazil) Language Pack for Visual Studio Code
-* 
+* usar opcao "salvar automaticamente"
 
 # Ferramentas
 * https://code.visualstudio.com/download
