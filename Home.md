@@ -16,4 +16,10 @@
 * documentacao - https://guides.github.com/features/mastering-markdown/
 * http://embedyoutube.org/
 
-# Visual Studio Code
+# Ferramentas
+* https://code.visualstudio.com/download
+* https://notepad-plus-plus.org/downloads/
+* https://www.soapui.org/downloads/soapui/
+* https://www.postman.com/downloads/
+* https://tortoisesvn.net/downloads.html
+
