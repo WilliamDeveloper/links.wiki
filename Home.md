@@ -2,6 +2,8 @@
 * https://desktop.github.com/
 * https://www.youtube.com/watch?v=xEKo29OWILE&list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA
 * https://youtu.be/2alg7MQ6_sI
+* https://git-scm.com/book
+* https://git-scm.com/downloads
 
 # Python
 * exercicios - https://www.youtube.com/playlist?list=PLHz_AreHm4dm6wYOIW20Nyg12TAjmMGT-
