@@ -1,4 +1,5 @@
 # Git e GitHub
+* https://desktop.github.com/
 * https://www.youtube.com/watch?v=xEKo29OWILE&list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA
 * https://youtu.be/2alg7MQ6_sI
 
@@ -7,3 +8,7 @@
 * AulaMundo1 - https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH
 * AulaMundo2 - https://www.youtube.com/playlist?list=PLHz_AreHm4dk_nZHmxxf_J0WRAqy5Czye
 * AulaMundo3 - https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6
+
+#Markdown
+* insignias - https://shields.io
+* documentacao - https://guides.github.com/features/mastering-markdown/
