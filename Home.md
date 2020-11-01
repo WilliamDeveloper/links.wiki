@@ -16,6 +16,10 @@
 * documentacao - https://guides.github.com/features/mastering-markdown/
 * http://embedyoutube.org/
 
+# Plugins Visual Studio Code
+* Portuguese(Brazil) Language Pack for Visual Studio Code
+* 
+
 # Ferramentas
 * https://code.visualstudio.com/download
 * https://notepad-plus-plus.org/downloads/
